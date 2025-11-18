@@ -1,0 +1,21 @@
+# Ignore build files
+*.exe
+*.o
+*.obj
+*.dll
+
+# Ignore database file
+employee.db
+
+# Ignore IDE files
+.vscode/
+*.code-workspace
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+
+# Ignore system files
+.DS_Store
+Thumbs.db
